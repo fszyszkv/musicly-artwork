@@ -1,0 +1,8 @@
+services:
+  musicly-artwork:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./artwork-cache:/cache
+    restart: unless-stopped
